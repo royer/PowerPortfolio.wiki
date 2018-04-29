@@ -25,4 +25,4 @@
 ![Profit Movement](https://github.com/royer/PowerPortfolio/blob/master/doc/img/screenshot_profit_mvmt.JPG)
 
 #### Sales Gain Report Page
-![Sales Gain](https://github.com/royer/PowerPortfolio/blob/master/doc/img/screenshot_salsgain.JPG)
+![Sales Gain](https://github.com/royer/PowerPortfolio/blob/master/doc/img/screenshot_salesgain.JPG)
